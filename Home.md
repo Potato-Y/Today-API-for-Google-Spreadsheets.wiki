@@ -1,5 +1,5 @@
 # Welcome to the Today-API-for-Google-Spreadsheets wiki!
-
+How to use?
 ## English
 [Here](https://github.com/Potato-Y/Today-API-for-Google-Spreadsheets/wiki/English)
 
